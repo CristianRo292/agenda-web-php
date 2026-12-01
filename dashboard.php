@@ -120,6 +120,24 @@ if ($result) {
             
             <!-- Acciones -->
             <div class="user-menu__actions">
+                <a href="data/exportar.php" class="btn btn-secondary btn-sm btn-block" role="menuitem" id="btn-exportar">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Exportar eventos (JSON)
+            </a>
+            <button type="button" class="btn btn-secondary btn-sm btn-block" role="menuitem" id="btn-importar">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 6px;">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="17 8 12 3 7 8"></polyline>
+                <line x1="12" y1="3" x2="12" y2="15"></line>
+              </svg>
+              Importar eventos (JSON)
+            </button>
+            <input type="file" id="input-importar" accept=".json,application/json" style="display: none;">
+            <div class="user-menu__divider"></div>
                 <a href="index.html" class="user-menu__action">
                 <!-- ´pendiente -->
                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -129,6 +147,8 @@ if ($result) {
                 <span>Inicio</span>
                 </a>
                 <div class="user-menu__divider"></div>
+                
+                
                 <a href="auth/logout.php" class="user-menu__action">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
@@ -377,6 +397,7 @@ if ($result) {
     </div>
   </footer>
 
+  <script src="js/importar-eventos.js"></script>
   <script src="js/modal-editar.js"></script>
   <script src="js/filtros-busqueda.js"></script>
   <script src="js/menu-usuario.js"></script>

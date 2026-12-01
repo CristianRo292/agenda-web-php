@@ -33,7 +33,7 @@ Sigue estos pasos para ejecutar el proyecto en tu entorno de desarrollo:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/tu-usuario/agenda-web.git
+   git clone https://github.com/CristianRo292/agenda-web-php.git
    cd agenda-web ```
    
 2. **Configurar la Base de Datos:**
@@ -65,7 +65,7 @@ Sigue estos pasos para ejecutar el proyecto en tu entorno de desarrollo:
     php -S localhost:8000
 
     Acceder a la Aplicación:
-    Abre tu navegador y visita: http://localhost:8000/bienvenida.php
+    Abre tu navegador y visita: http://localhost:8000/dashboard.php
 
 5. **Despliegue en Producción**
 
